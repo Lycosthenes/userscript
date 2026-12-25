@@ -1,0 +1,57 @@
+export const state = {
+  bvid: '',
+  page: 1,
+  activeSite: null, // 当前命中的站点对象
+  matchReason: '',  // 'bvid_index' | 'official_series' | 'official_replay' | 'backup_source' | 'manual' | 'none' | 'no_sites'
+  fromCache: false,
+  sessionId: 0,
+  offsetSec: 0,
+  segmentClock: null,
+  totalPages: 1,
+  totalDuration: 0,
+  partDuration: 0,
+  partStartOffset: 0,
+  parts: [],
+  sessionSegments: [],
+  pageSegments: [],
+  panelOpen: false,
+  activeTab: 'chapters', // chapters | tag | settings
+  tagDraftContext: null,
+  markStart: null,
+  markEnd: null,
+  selectedGame: null,
+  searchQuery: '',
+  searchResults: [],
+  draftSubTag: '',
+  draftNote: '',
+  videoViewCache: null,
+  lastErrorText: '',
+  lastActiveSegKey: '__init__',
+  loadSeq: 0,
+  searching: false,
+  // 添加站点表单草稿与测试反馈
+  newSiteUrl: '',
+  newSiteOnlyIndexed: false,
+  testingSite: false,
+  testFeedback: null, // { ok: boolean, text: string }
+  syncingOrigin: '',
+}
+
+export const domCache = {
+  video: null,
+  progressWrap: null,
+  progressEl: null,
+  schedule: null,
+  layer: null,
+  tip: null,
+  popup: null,
+  segEls: [],
+  shadowArea: null,
+  shadowSchedule: null,
+  shadowLayer: null,
+  shadowHead: null,
+  ctrlBadge: null,
+  lastShadowPct: -1,
+  lastHoverIdx: -1,
+  hoverRect: null,
+}

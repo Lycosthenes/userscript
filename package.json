@@ -1,0 +1,20 @@
+{
+  "name": "lycosthenes-userscript",
+  "private": true,
+  "version": "1.4.0",
+  "type": "module",
+  "description": "Lycosthenes companion userscript (modular ES source + GreasyFork-compliant single-file bundle)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:check": "node scripts/build.mjs --check",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}
